@@ -13,7 +13,7 @@ const portfolioData = {
         {
             title: "Design & Web",
             icon: "fa-pen-ruler",
-            tags: ["Figma", "HTML", "CSS", "JavaScript", "Python", "Django", "Bootstrap", "C++"]
+            tags: ["Figma", "HTML", "CSS", "JavaScript", "Python", "Django", "Bootstrap", "C++","Vite","React"]
         },
         {
             title: "Digital Art & Media",
@@ -23,13 +23,13 @@ const portfolioData = {
         {
             title: "Database & Network",
             icon: "fa-server",
-            tags: ["MySQL", "Cisco Packet Tracer", "Huawei Cloud", "AWS Cloud"]
+            tags: ["MySQL", "Cisco Packet Tracer", "Huawei Cloud", "AWS Cloud","Supabase","Postgresql"]
         }
     ],
 
     experience: [
         {
-            role: "ช่างเทคนิคและพนักงานขาย",
+            role: "Technical support And Sales assistant",
             org: "Win Win Com",
             date: "2024 · ระยะเวลา 4 เดือน",
             points: [
@@ -40,13 +40,14 @@ const portfolioData = {
             ]
         },
         {
-            role: "ออกแบบกราฟิกและติดตั้ง",
+            role: "Graphic Design",
             org: "Signage Shop Soi 4",
             date: "2022 · ระยะเวลา 4 เดือน",
             points: [
                 "ออกแบบกราฟิกสำหรับสื่อสิ่งพิมพ์และป้ายโฆษณา",
                 "จัดเตรียมไฟล์งานให้ถูกต้องและพร้อมสำหรับส่งพิมพ์จริง",
-                "ออกแบบ Artwork และ Digital Art"
+                "ออกแบบ Artwork และ Digital Art",
+                "ติดตั้งกราฟิก Onsite"
             ]
         },
         {
