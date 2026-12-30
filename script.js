@@ -33,8 +33,10 @@ const portfolioData = {
             org: "Win Win Com",
             date: "2024 · ระยะเวลา 4 เดือน",
             points: [
-                "ซ่อมและแก้ปัญหาคอมพิวเตอร์เบื้องต้นให้ลูกค้า",
-                "ให้คำแนะนำเกี่ยวกับอุปกรณ์ไอทีและดูแลการขาย"
+                "ซ่อมและแก้ปัญหาคอมพิวเตอร์ให้ลูกค้า",
+                "ให้คำแนะนำเกี่ยวกับอุปกรณ์ไอทีและดูแลการขาย",
+                "เดินทางบริการซ่อมแซมแบบ Onsite",
+                "ติดตั้ง Internet Onsite"
             ]
         },
         {
@@ -43,7 +45,19 @@ const portfolioData = {
             date: "2022 · ระยะเวลา 4 เดือน",
             points: [
                 "ออกแบบกราฟิกสำหรับสื่อสิ่งพิมพ์และป้ายโฆษณา",
-                "จัดเตรียมไฟล์งานให้ถูกต้องและพร้อมสำหรับส่งพิมพ์จริง"
+                "จัดเตรียมไฟล์งานให้ถูกต้องและพร้อมสำหรับส่งพิมพ์จริง",
+                "ออกแบบ Artwork และ Digital Art"
+            ]
+        },
+        {
+            role: "Workflow Automation Developer Intern",
+            org: "Extreme Software Tech Co., Ltd",
+            date: "2026 · ระยะเวลา 4 เดือน",
+            points: [
+                "วิเคราะห์กระบวนการทำงานออกแบบ Workflow",
+                "สร้างและพัฒนา Workflow Automation N8n",
+                "สร้างและพัฒนา Web Application ตามความต้องการ",
+                "ออกแบบ Database"
             ]
         }
     ],
@@ -52,7 +66,7 @@ const portfolioData = {
         {
             role: "ปริญญาตรี เทคโนโลยีสารสนเทศ",
             org: "มหาวิทยาลัยศรีปทุม",
-            date: "2025 — ปัจจุบัน",
+            date: "2025 — 2027",
             points: ["CGPA: 3.98"]
         },
         {
@@ -180,6 +194,26 @@ const portfolioData = {
                 { text: "ดูโค้ด (GitHub)", url: "https://github.com/mtyks/Basic-GameTopUpSite" },
                 { text: "ดูโค้ด (Google Drive)", url: "https://drive.google.com/file/d/1AXPEJhWfVC7nC4847els1GUYPBToBQYr/view?usp=drive_link" },
                 { text: "Live Preview", url: "https://mtyks.github.io/Basic-GameTopUpSite/" }
+            ]
+        },
+        {
+            title: "AI-Resume-Screening-N8n",
+            description: "ระบบคัดกรองใบสมัครงานอัตโนมัติ ช่วยให้การทำงานรวดเร็วและเปรียบเทียบทักษะที่ทางบริษัทต้องการได้ตรงยิ่งขึ้นและประเมินเทียบเกณฑ์ตำแหน่งเพื่อให้ทาง HR/Admin ดูผลและจัดการผ่านหน้าเว็บอย่างอิสระ หมายเหตุ : Database ตอนนี้หยุดไว้ชั่วคราวเนื่องจากยังไม่มีการใช้งาน ณ ปัจจุบัน",
+            category: "RPA",
+            tags: ["n8n", "RPA","Supabase"],
+            links: [
+                { text: "ดูโค้ด (GitHub)", url: "https://github.com/mtyks/AI-Resume-Screening-N8n" },
+                { text: "Live Preview", url: "https://ai-resume-screening-n8n.vercel.app/" }
+            ]
+        },
+         {
+            title: "Enterprise Management & Service Portal",
+            description: "ระบบบริการและบริหารจัดการองค์กร ที่ครอบคลุมการแจ้งซ่อมและจัดการครุภัณฑ์ และแสดงข้อมูลผ่าน Qr Code เพื่อความสะดวกรวดเร็วในการจัดการ โดยทำงานเป็นทีม 2 Frontend 2 Backend 2 Data Collection ทำหน้าที่ออกแบบ Database และ Feature หน้าเว็บ",
+            category: "Web Dev",
+            tags: ["Website", "Github", "Vite", "Supabase"],
+            links: [
+                { text: "ดูโค้ด (GitHub)", url: "https://github.com/mtyks/Asset-Management-System" },
+                { text: "Live Preview", url: "https://asset-management-system-ten-virid.vercel.app/" }
             ]
         }
     ],
