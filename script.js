@@ -8,7 +8,7 @@ const portfolioData = {
         {
             title: "Automation & AI",
             icon: "fa-diagram-project",
-            tags: ["UiPath", "n8n", "RPA", "Generative AI (Gemini Pro)"]
+            tags: ["UiPath", "n8n", "RPA", "Generative AI"]
         },
         {
             title: "Design & Web",
